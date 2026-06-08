@@ -1,4 +1,4 @@
-#SpamShield AI Spam SMS Detector (V.1.0)
+# SpamShield AI Spam SMS Detector (V.1.0)
 
 A python application that detects spam SMS messages, graphs spam data history and has a simple authentication system
 
