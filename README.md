@@ -4,7 +4,7 @@ A python application that detects spam SMS messages, graphs spam data history an
 
 **Overview**
 
-This project was developed in June-July 2026. 
+This project was developed in June 2026. 
 
 In an era of emerging cyber security threats, being able to indentify spam messages is becoming an increasingly critical skill in day to day life.
 However, this process can be made easier through AI apps that use machine learning algorithms to detect spam messages.
@@ -48,7 +48,7 @@ Zip the "AI Spam SMS Detector" folder, install the dependencies and run it in yo
 
 **Reflection**
 
-This project was developed in June-July 2026, and was an exploration databases, machine learning and cyber security. 
+This project was developed in June 2026, and was an exploration databases, machine learning and cyber security. 
 From creating this project I learned how to use machine learning models to classify text through TF-IDF vectoriser and Multinomial NB. 
 Furthermore, I upgraded my database and authentication skills by switching from using a csv database to a SQL database, which is more scalable and secure. 
 Additionally, I refined my data visualisation skills through usage of matplotlib and improved my project structure logic by using the os library for organisation. 
