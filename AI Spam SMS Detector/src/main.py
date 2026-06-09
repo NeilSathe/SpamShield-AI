@@ -7,7 +7,6 @@ import joblib
 import os
 import matplotlib.pyplot as plt
 import sys
-import mailbox
 
 #dataset used
 
