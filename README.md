@@ -53,7 +53,7 @@ From creating this project I learned how to use machine learning models to class
 Furthermore, I upgraded my database and authentication skills by switching from using a csv database to a SQL database, which is more scalable and secure. 
 Additionally, I refined my data visualisation skills through usage of matplotlib and improved my project structure logic by using the os library for organisation. 
 However, some limitations of this project include insecure passwords, the fact that the user must enter the text (lack of automation) and that it uses a general data source for training. 
-In the next version of this project, I plan to improve security by using encrypting methods such as hashing, increase automation through usage of oAuth clients to connect to gmail and will increase individual accuracy by training the ML model on user data as well.
+In the next version of this project, I plan to improve security by using encrypting methods such as hashing, increase automation through connecting to email accounts and will increase individual accuracy by training the ML model on user data as well.
 
 
 
